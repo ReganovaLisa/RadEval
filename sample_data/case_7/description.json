@@ -1,0 +1,59 @@
+{
+    "case_metadata": {
+        "case_title": "case_7"
+    },
+    "patient_demographics": {
+        "age": "50",
+        "sex": "male"
+    },
+    "clinical_presentation": {
+        "clinical_history": [
+            "Generic clinical history for case_7"
+        ]
+    },
+    "images": [
+        {
+            "image_id": "metachronous-breast-cancer-2012",
+            "modality": "X-ray",
+            "body_region": "Unknown",
+            "image_description": {
+                "real": "Findings for metachronous-breast-cancer-2012.png",
+                "generated": [
+                    "Generated description 1 for metachronous-breast-cancer-2012: The image demonstrates typical features consistent with the given condition.",
+                    "Generated description 2 for metachronous-breast-cancer-2012: The findings are non-specific but may indicate mild abnormalities."
+                ]
+            }
+        },
+        {
+            "image_id": "metachronous-breast-cancer-2013",
+            "modality": "X-ray",
+            "body_region": "Unknown",
+            "image_description": {
+                "real": "Findings for metachronous-breast-cancer-2013.png",
+                "generated": [
+                    "Generated description 1 for metachronous-breast-cancer-2013: The image demonstrates typical features consistent with the given condition.",
+                    "Generated description 2 for metachronous-breast-cancer-2013: The findings are non-specific but may indicate mild abnormalities."
+                ]
+            }
+        },
+        {
+            "image_id": "metachronous-breast-cancer-ultrasound",
+            "modality": "X-ray",
+            "body_region": "Unknown",
+            "image_description": {
+                "real": "Findings for metachronous-breast-cancer-ultrasound.png",
+                "generated": [
+                    "Generated description 1 for metachronous-breast-cancer-ultrasound: The image demonstrates typical features consistent with the given condition.",
+                    "Generated description 2 for metachronous-breast-cancer-ultrasound: The findings are non-specific but may indicate mild abnormalities."
+                ]
+            }
+        }
+    ],
+    "diagnosis_description": {
+        "real": "Real diagnosis description for case_7.",
+        "generated": [
+            "Generated diagnosis 1 for case_7: Based on the provided clinical history and imaging, the most likely diagnosis is consistent with the patient's symptoms.",
+            "Generated diagnosis 2 for case_7: Differential diagnosis includes several possibilities, requires further clinical correlation."
+        ]
+    }
+}

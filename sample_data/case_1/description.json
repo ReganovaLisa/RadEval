@@ -1,0 +1,59 @@
+{
+    "case_metadata": {
+        "case_title": "case_1"
+    },
+    "patient_demographics": {
+        "age": "50",
+        "sex": "male"
+    },
+    "clinical_presentation": {
+        "clinical_history": [
+            "Generic clinical history for case_1"
+        ]
+    },
+    "images": [
+        {
+            "image_id": "lung-cancer-metastatic-to-lung-frontal-2",
+            "modality": "X-ray",
+            "body_region": "Unknown",
+            "image_description": {
+                "real": "Findings for lung-cancer-metastatic-to-lung-frontal-2.jpg",
+                "generated": [
+                    "Generated description 1 for lung-cancer-metastatic-to-lung-frontal-2: The image demonstrates typical features consistent with the given condition.",
+                    "Generated description 2 for lung-cancer-metastatic-to-lung-frontal-2: The findings are non-specific but may indicate mild abnormalities."
+                ]
+            }
+        },
+        {
+            "image_id": "lung-cancer-metastatic-to-lung-frontal",
+            "modality": "X-ray",
+            "body_region": "Unknown",
+            "image_description": {
+                "real": "Findings for lung-cancer-metastatic-to-lung-frontal.jpg",
+                "generated": [
+                    "Generated description 1 for lung-cancer-metastatic-to-lung-frontal: The image demonstrates typical features consistent with the given condition.",
+                    "Generated description 2 for lung-cancer-metastatic-to-lung-frontal: The findings are non-specific but may indicate mild abnormalities."
+                ]
+            }
+        },
+        {
+            "image_id": "lung-cancer-metastatic-to-lung-lateral",
+            "modality": "X-ray",
+            "body_region": "Unknown",
+            "image_description": {
+                "real": "Findings for lung-cancer-metastatic-to-lung-lateral.jpg",
+                "generated": [
+                    "Generated description 1 for lung-cancer-metastatic-to-lung-lateral: The image demonstrates typical features consistent with the given condition.",
+                    "Generated description 2 for lung-cancer-metastatic-to-lung-lateral: The findings are non-specific but may indicate mild abnormalities."
+                ]
+            }
+        }
+    ],
+    "diagnosis_description": {
+        "real": "Real diagnosis description for case_1.",
+        "generated": [
+            "Generated diagnosis 1 for case_1: Based on the provided clinical history and imaging, the most likely diagnosis is consistent with the patient's symptoms.",
+            "Generated diagnosis 2 for case_1: Differential diagnosis includes several possibilities, requires further clinical correlation."
+        ]
+    }
+}

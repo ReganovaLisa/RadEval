@@ -1,0 +1,131 @@
+{
+    "case_metadata": {
+        "case_title": "case_6"
+    },
+    "patient_demographics": {
+        "age": "50",
+        "sex": "male"
+    },
+    "clinical_presentation": {
+        "clinical_history": [
+            "Generic clinical history for case_6"
+        ]
+    },
+    "images": [
+        {
+            "image_id": "prostate-cancer-ultrasound (1)",
+            "modality": "X-ray",
+            "body_region": "Unknown",
+            "image_description": {
+                "real": "Findings for prostate-cancer-ultrasound (1).jpg",
+                "generated": [
+                    "Generated description 1 for prostate-cancer-ultrasound (1): The image demonstrates typical features consistent with the given condition.",
+                    "Generated description 2 for prostate-cancer-ultrasound (1): The findings are non-specific but may indicate mild abnormalities."
+                ]
+            }
+        },
+        {
+            "image_id": "prostate-cancer-ultrasound (2)",
+            "modality": "X-ray",
+            "body_region": "Unknown",
+            "image_description": {
+                "real": "Findings for prostate-cancer-ultrasound (2).jpg",
+                "generated": [
+                    "Generated description 1 for prostate-cancer-ultrasound (2): The image demonstrates typical features consistent with the given condition.",
+                    "Generated description 2 for prostate-cancer-ultrasound (2): The findings are non-specific but may indicate mild abnormalities."
+                ]
+            }
+        },
+        {
+            "image_id": "prostate-cancer-ultrasound (3)",
+            "modality": "X-ray",
+            "body_region": "Unknown",
+            "image_description": {
+                "real": "Findings for prostate-cancer-ultrasound (3).jpg",
+                "generated": [
+                    "Generated description 1 for prostate-cancer-ultrasound (3): The image demonstrates typical features consistent with the given condition.",
+                    "Generated description 2 for prostate-cancer-ultrasound (3): The findings are non-specific but may indicate mild abnormalities."
+                ]
+            }
+        },
+        {
+            "image_id": "prostate-cancer-ultrasound (4)",
+            "modality": "X-ray",
+            "body_region": "Unknown",
+            "image_description": {
+                "real": "Findings for prostate-cancer-ultrasound (4).jpg",
+                "generated": [
+                    "Generated description 1 for prostate-cancer-ultrasound (4): The image demonstrates typical features consistent with the given condition.",
+                    "Generated description 2 for prostate-cancer-ultrasound (4): The findings are non-specific but may indicate mild abnormalities."
+                ]
+            }
+        },
+        {
+            "image_id": "prostate-cancer-ultrasound (5)",
+            "modality": "X-ray",
+            "body_region": "Unknown",
+            "image_description": {
+                "real": "Findings for prostate-cancer-ultrasound (5).jpg",
+                "generated": [
+                    "Generated description 1 for prostate-cancer-ultrasound (5): The image demonstrates typical features consistent with the given condition.",
+                    "Generated description 2 for prostate-cancer-ultrasound (5): The findings are non-specific but may indicate mild abnormalities."
+                ]
+            }
+        },
+        {
+            "image_id": "prostate-cancer-ultrasound (6)",
+            "modality": "X-ray",
+            "body_region": "Unknown",
+            "image_description": {
+                "real": "Findings for prostate-cancer-ultrasound (6).jpg",
+                "generated": [
+                    "Generated description 1 for prostate-cancer-ultrasound (6): The image demonstrates typical features consistent with the given condition.",
+                    "Generated description 2 for prostate-cancer-ultrasound (6): The findings are non-specific but may indicate mild abnormalities."
+                ]
+            }
+        },
+        {
+            "image_id": "prostate-cancer-ultrasound (7)",
+            "modality": "X-ray",
+            "body_region": "Unknown",
+            "image_description": {
+                "real": "Findings for prostate-cancer-ultrasound (7).jpg",
+                "generated": [
+                    "Generated description 1 for prostate-cancer-ultrasound (7): The image demonstrates typical features consistent with the given condition.",
+                    "Generated description 2 for prostate-cancer-ultrasound (7): The findings are non-specific but may indicate mild abnormalities."
+                ]
+            }
+        },
+        {
+            "image_id": "prostate-cancer-ultrasound (8)",
+            "modality": "X-ray",
+            "body_region": "Unknown",
+            "image_description": {
+                "real": "Findings for prostate-cancer-ultrasound (8).jpg",
+                "generated": [
+                    "Generated description 1 for prostate-cancer-ultrasound (8): The image demonstrates typical features consistent with the given condition.",
+                    "Generated description 2 for prostate-cancer-ultrasound (8): The findings are non-specific but may indicate mild abnormalities."
+                ]
+            }
+        },
+        {
+            "image_id": "prostate-cancer-ultrasound",
+            "modality": "X-ray",
+            "body_region": "Unknown",
+            "image_description": {
+                "real": "Findings for prostate-cancer-ultrasound.jpg",
+                "generated": [
+                    "Generated description 1 for prostate-cancer-ultrasound: The image demonstrates typical features consistent with the given condition.",
+                    "Generated description 2 for prostate-cancer-ultrasound: The findings are non-specific but may indicate mild abnormalities."
+                ]
+            }
+        }
+    ],
+    "diagnosis_description": {
+        "real": "Real diagnosis description for case_6.",
+        "generated": [
+            "Generated diagnosis 1 for case_6: Based on the provided clinical history and imaging, the most likely diagnosis is consistent with the patient's symptoms.",
+            "Generated diagnosis 2 for case_6: Differential diagnosis includes several possibilities, requires further clinical correlation."
+        ]
+    }
+}

@@ -1,0 +1,47 @@
+{
+    "case_metadata": {
+        "case_title": "case_5"
+    },
+    "patient_demographics": {
+        "age": "50",
+        "sex": "male"
+    },
+    "clinical_presentation": {
+        "clinical_history": [
+            "Generic clinical history for case_5"
+        ]
+    },
+    "images": [
+        {
+            "image_id": "papillary-thyroid-cancer-6-ct",
+            "modality": "X-ray",
+            "body_region": "Unknown",
+            "image_description": {
+                "real": "Findings for papillary-thyroid-cancer-6-ct.jpg",
+                "generated": [
+                    "Generated description 1 for papillary-thyroid-cancer-6-ct: The image demonstrates typical features consistent with the given condition.",
+                    "Generated description 2 for papillary-thyroid-cancer-6-ct: The findings are non-specific but may indicate mild abnormalities."
+                ]
+            }
+        },
+        {
+            "image_id": "papillary-thyroid-cancer-6-x-ray",
+            "modality": "X-ray",
+            "body_region": "Unknown",
+            "image_description": {
+                "real": "Findings for papillary-thyroid-cancer-6-x-ray.jpg",
+                "generated": [
+                    "Generated description 1 for papillary-thyroid-cancer-6-x-ray: The image demonstrates typical features consistent with the given condition.",
+                    "Generated description 2 for papillary-thyroid-cancer-6-x-ray: The findings are non-specific but may indicate mild abnormalities."
+                ]
+            }
+        }
+    ],
+    "diagnosis_description": {
+        "real": "Real diagnosis description for case_5.",
+        "generated": [
+            "Generated diagnosis 1 for case_5: Based on the provided clinical history and imaging, the most likely diagnosis is consistent with the patient's symptoms.",
+            "Generated diagnosis 2 for case_5: Differential diagnosis includes several possibilities, requires further clinical correlation."
+        ]
+    }
+}

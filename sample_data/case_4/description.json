@@ -1,0 +1,47 @@
+{
+    "case_metadata": {
+        "case_title": "case_4"
+    },
+    "patient_demographics": {
+        "age": "50",
+        "sex": "male"
+    },
+    "clinical_presentation": {
+        "clinical_history": [
+            "Generic clinical history for case_4"
+        ]
+    },
+    "images": [
+        {
+            "image_id": "esophageal-cancer-3-oblique-2",
+            "modality": "X-ray",
+            "body_region": "Unknown",
+            "image_description": {
+                "real": "Findings for esophageal-cancer-3-oblique-2.png",
+                "generated": [
+                    "Generated description 1 for esophageal-cancer-3-oblique-2: The image demonstrates typical features consistent with the given condition.",
+                    "Generated description 2 for esophageal-cancer-3-oblique-2: The findings are non-specific but may indicate mild abnormalities."
+                ]
+            }
+        },
+        {
+            "image_id": "esophageal-cancer-3-oblique",
+            "modality": "X-ray",
+            "body_region": "Unknown",
+            "image_description": {
+                "real": "Findings for esophageal-cancer-3-oblique.png",
+                "generated": [
+                    "Generated description 1 for esophageal-cancer-3-oblique: The image demonstrates typical features consistent with the given condition.",
+                    "Generated description 2 for esophageal-cancer-3-oblique: The findings are non-specific but may indicate mild abnormalities."
+                ]
+            }
+        }
+    ],
+    "diagnosis_description": {
+        "real": "Real diagnosis description for case_4.",
+        "generated": [
+            "Generated diagnosis 1 for case_4: Based on the provided clinical history and imaging, the most likely diagnosis is consistent with the patient's symptoms.",
+            "Generated diagnosis 2 for case_4: Differential diagnosis includes several possibilities, requires further clinical correlation."
+        ]
+    }
+}

@@ -1,0 +1,42 @@
+
+PostgreSQL Database directory appears to contain a database; Skipping initialization
+
+2026-03-14 13:25:34.952 UTC [1] LOG:  starting PostgreSQL 16.13 on x86_64-pc-linux-musl, compiled by gcc (Alpine 15.2.0) 15.2.0, 64-bit
+2026-03-14 13:25:34.953 UTC [1] LOG:  listening on IPv4 address "0.0.0.0", port 5432
+2026-03-14 13:25:34.953 UTC [1] LOG:  listening on IPv6 address "::", port 5432
+2026-03-14 13:25:34.960 UTC [1] LOG:  listening on Unix socket "/var/run/postgresql/.s.PGSQL.5432"
+2026-03-14 13:25:34.972 UTC [29] LOG:  database system was interrupted; last known up at 2026-03-13 09:59:36 UTC
+2026-03-14 13:25:35.540 UTC [29] LOG:  database system was not properly shut down; automatic recovery in progress
+2026-03-14 13:25:35.548 UTC [29] LOG:  redo starts at 0/1A3BA08
+2026-03-14 13:25:35.548 UTC [29] LOG:  invalid record length at 0/1A3BAF0: expected at least 24, got 0
+2026-03-14 13:25:35.548 UTC [29] LOG:  redo done at 0/1A3BAB8 system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+2026-03-14 13:25:35.557 UTC [27] LOG:  checkpoint starting: end-of-recovery immediate wait
+2026-03-14 13:25:35.578 UTC [27] LOG:  checkpoint complete: wrote 3 buffers (0.0%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.006 s, sync=0.003 s, total=0.025 s; sync files=2, longest=0.002 s, average=0.002 s; distance=0 kB, estimate=0 kB; lsn=0/1A3BAF0, redo lsn=0/1A3BAF0
+2026-03-14 13:25:35.593 UTC [1] LOG:  database system is ready to accept connections
+2026-03-14 13:30:35.701 UTC [27] LOG:  checkpoint starting: time
+2026-03-14 13:30:40.056 UTC [27] LOG:  checkpoint complete: wrote 43 buffers (0.3%); 0 WAL file(s) added, 0 removed, 0 recycled; write=4.235 s, sync=0.059 s, total=4.355 s; sync files=32, longest=0.049 s, average=0.002 s; distance=215 kB, estimate=215 kB; lsn=0/1A719F8, redo lsn=0/1A719C0
+2026-03-14 14:25:00.458 UTC [33] ERROR:  column "task_id" of relation "evaluations" does not exist at character 26
+2026-03-14 14:25:00.458 UTC [33] STATEMENT:  INSERT INTO evaluations (task_id, user_id, feedback_data, created_at) VALUES ('case_1_type2', 'test', '{"points": 10, "feedback": "test"}'::JSON, '2026-03-14T14:25:00.451664'::timestamp) RETURNING evaluations.id
+2026-03-14 14:26:41.588 UTC [33] ERROR:  column evaluations.task_id does not exist at character 42
+2026-03-14 14:26:41.588 UTC [33] HINT:  Perhaps you meant to reference the column "evaluations.case_id".
+2026-03-14 14:26:41.588 UTC [33] STATEMENT:  SELECT evaluations.id AS evaluations_id, evaluations.task_id AS evaluations_task_id, evaluations.user_id AS evaluations_user_id, evaluations.feedback_data AS evaluations_feedback_data, evaluations.created_at AS evaluations_created_at 
+	FROM evaluations
+2026-03-14 14:26:45.096 UTC [33] ERROR:  column evaluations.task_id does not exist at character 42
+2026-03-14 14:26:45.096 UTC [33] HINT:  Perhaps you meant to reference the column "evaluations.case_id".
+2026-03-14 14:26:45.096 UTC [33] STATEMENT:  SELECT evaluations.id AS evaluations_id, evaluations.task_id AS evaluations_task_id, evaluations.user_id AS evaluations_user_id, evaluations.feedback_data AS evaluations_feedback_data, evaluations.created_at AS evaluations_created_at 
+	FROM evaluations
+
+PostgreSQL Database directory appears to contain a database; Skipping initialization
+
+2026-03-15 09:37:26.362 UTC [1] LOG:  starting PostgreSQL 16.13 on x86_64-pc-linux-musl, compiled by gcc (Alpine 15.2.0) 15.2.0, 64-bit
+2026-03-15 09:37:26.362 UTC [1] LOG:  listening on IPv4 address "0.0.0.0", port 5432
+2026-03-15 09:37:26.362 UTC [1] LOG:  listening on IPv6 address "::", port 5432
+2026-03-15 09:37:26.367 UTC [1] LOG:  listening on Unix socket "/var/run/postgresql/.s.PGSQL.5432"
+2026-03-15 09:37:26.375 UTC [29] LOG:  database system was interrupted; last known up at 2026-03-14 13:30:40 UTC
+2026-03-15 09:37:26.649 UTC [29] LOG:  database system was not properly shut down; automatic recovery in progress
+2026-03-15 09:37:26.653 UTC [29] LOG:  redo starts at 0/1A719C0
+2026-03-15 09:37:26.653 UTC [29] LOG:  invalid record length at 0/1A71AA8: expected at least 24, got 0
+2026-03-15 09:37:26.653 UTC [29] LOG:  redo done at 0/1A71A70 system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+2026-03-15 09:37:26.659 UTC [27] LOG:  checkpoint starting: end-of-recovery immediate wait
+2026-03-15 09:37:26.678 UTC [27] LOG:  checkpoint complete: wrote 3 buffers (0.0%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.007 s, sync=0.002 s, total=0.022 s; sync files=2, longest=0.001 s, average=0.001 s; distance=0 kB, estimate=0 kB; lsn=0/1A71AA8, redo lsn=0/1A71AA8
+2026-03-15 09:37:26.689 UTC [1] LOG:  database system is ready to accept connections

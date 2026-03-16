@@ -1,0 +1,59 @@
+{
+    "case_metadata": {
+        "case_title": "case_3"
+    },
+    "patient_demographics": {
+        "age": "50",
+        "sex": "male"
+    },
+    "clinical_presentation": {
+        "clinical_history": [
+            "Generic clinical history for case_3"
+        ]
+    },
+    "images": [
+        {
+            "image_id": "oesophageal-cancer-7-lateral",
+            "modality": "X-ray",
+            "body_region": "Unknown",
+            "image_description": {
+                "real": "Findings for oesophageal-cancer-7-lateral.jpeg",
+                "generated": [
+                    "Generated description 1 for oesophageal-cancer-7-lateral: The image demonstrates typical features consistent with the given condition.",
+                    "Generated description 2 for oesophageal-cancer-7-lateral: The findings are non-specific but may indicate mild abnormalities."
+                ]
+            }
+        },
+        {
+            "image_id": "oesophageal-cancer-7-oblique-2",
+            "modality": "X-ray",
+            "body_region": "Unknown",
+            "image_description": {
+                "real": "Findings for oesophageal-cancer-7-oblique-2.jpeg",
+                "generated": [
+                    "Generated description 1 for oesophageal-cancer-7-oblique-2: The image demonstrates typical features consistent with the given condition.",
+                    "Generated description 2 for oesophageal-cancer-7-oblique-2: The findings are non-specific but may indicate mild abnormalities."
+                ]
+            }
+        },
+        {
+            "image_id": "oesophageal-cancer-7-oblique",
+            "modality": "X-ray",
+            "body_region": "Unknown",
+            "image_description": {
+                "real": "Findings for oesophageal-cancer-7-oblique.jpeg",
+                "generated": [
+                    "Generated description 1 for oesophageal-cancer-7-oblique: The image demonstrates typical features consistent with the given condition.",
+                    "Generated description 2 for oesophageal-cancer-7-oblique: The findings are non-specific but may indicate mild abnormalities."
+                ]
+            }
+        }
+    ],
+    "diagnosis_description": {
+        "real": "Real diagnosis description for case_3.",
+        "generated": [
+            "Generated diagnosis 1 for case_3: Based on the provided clinical history and imaging, the most likely diagnosis is consistent with the patient's symptoms.",
+            "Generated diagnosis 2 for case_3: Differential diagnosis includes several possibilities, requires further clinical correlation."
+        ]
+    }
+}
