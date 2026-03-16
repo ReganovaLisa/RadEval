@@ -2,6 +2,8 @@
 
 A clinical feedback interface for radiological evaluations, designed for radiologists to review and compare model-generated reports.
 
+![Admin Demo](demonstration/admin_usage.gif)
+![Annotator Demo](demonstration/user_usage.gif)
 ## Getting Started
 
 ### Prerequisites
